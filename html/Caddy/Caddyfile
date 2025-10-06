@@ -1,0 +1,30 @@
+# Caddyfile - Caddy server configuration
+
+# Serve on localhost:8080
+:80 {
+    # Root directory for HTML files
+    root * /usr/share/caddy
+    
+    # Try to serve index.html if it exists, otherwise show directory listing
+    try_files {path} {path}/index.html {path}/index.htm
+
+    # Enable file server with directory browsing
+    file_server browse
+    
+    # Optional: Enable automatic compression
+    encode gzip
+    
+    # Optional: Set headers for better development experience
+    header {
+        # Disable caching for development
+        Cache-Control "no-cache, no-store, must-revalidate"
+        Pragma "no-cache"
+        Expires "0"
+    }
+    
+    # Log requests for debugging
+    log {
+        output stdout
+        format console
+    }
+}

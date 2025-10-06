@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student HTML Server</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 { color: #333; }
+        .success { color: #28a745; }
+        .info {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>🎉 HTML Server is Running!</h1>
+    <p class="success">✅ Caddy server is successfully serving your HTML files</p>
+
+    <div class="info">
+        <h3>How to use:</h3>
+        <ul>
+            <li>Place your HTML files in the <code>html/</code> directory</li>
+            <li>Access them at <code>http://localhost:8080/filename.html</code></li>
+            <li>Browse all files at <code>http://localhost:8080/</code></li>
+            <li>Files are automatically reloaded when you save changes</li>
+        </ul>
+    </div>
+</div>
+</body>
+</html>

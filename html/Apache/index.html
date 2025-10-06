@@ -1,0 +1,131 @@
+<!-- html/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apache HTML Server - Student Projects</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: white;
+        }
+        .container {
+            background: rgba(255,255,255,0.1);
+            padding: 40px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+        }
+        h1 {
+            color: #fff;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .subtitle {
+            text-align: center;
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+        .success {
+            color: #4CAF50;
+            font-size: 1.1em;
+            font-weight: bold;
+        }
+        .info {
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 4px solid #4CAF50;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .feature {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .feature h3 {
+            color: #FFD93D;
+            margin-bottom: 10px;
+        }
+        ul li { margin: 8px 0; }
+        a {
+            color: #FFD93D;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover {
+            color: #FFC107;
+            text-decoration: underline;
+        }
+        code {
+            background: rgba(0,0,0,0.3);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>🚀 Apache HTML Server</h1>
+    <div class="subtitle">Ready for Student Web Development</div>
+
+    <p class="success">✅ Apache HTTP Server is running successfully!</p>
+
+    <div class="info">
+        <h3>🎯 Quick Start Guide:</h3>
+        <ul>
+            <li>Place your HTML files in the <code>html/</code> directory</li>
+            <li>Access them at <code>http://localhost:8080/filename.html</code></li>
+            <li>Create folders for organized projects</li>
+            <li>Files with <code>index.html</code> are served automatically</li>
+            <li>Browse all files at <code>http://localhost:8080/</code></li>
+        </ul>
+    </div>
+
+    <div class="features">
+        <div class="feature">
+            <h3>📁 File Management</h3>
+            <p>Automatic directory browsing with clean, professional listings</p>
+        </div>
+        <div class="feature">
+            <h3>⚡ Live Updates</h3>
+            <p>Save your files and refresh - changes appear instantly</p>
+        </div>
+        <div class="feature">
+            <h3>🔧 Developer Ready</h3>
+            <p>Optimized for HTML, CSS, JavaScript development</p>
+        </div>
+        <div class="feature">
+            <h3>🌐 Standard Server</h3>
+            <p>Industry-standard Apache HTTP Server technology</p>
+        </div>
+    </div>
+
+    <div class="info">
+        <h3>💡 Pro Tips:</h3>
+        <ul>
+            <li>Use folders to organize different projects</li>
+            <li>Name your main file <code>index.html</code> for clean URLs</li>
+            <li>Check browser dev tools (F12) for debugging</li>
+            <li>Apache serves your files exactly like a real web server</li>
+        </ul>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  apache:
+    image: httpd:2.4-alpine
+    container_name: html-apache-server
+    ports:
+      - "8080:80"
+    volumes:
+      # Mount your HTML files directory
+      - ./html:/usr/local/apache2/htdocs
+      # Mount Apache configuration
+      - ./httpd.conf:/usr/local/apache2/conf/httpd.conf
+    restart: unless-stopped
+    environment:
+      - APACHE_RUN_USER=www-data
+      - APACHE_RUN_GROUP=www-data
+      - APACHE_LOG_LEVEL=info

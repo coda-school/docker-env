@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  caddy:
+    image: caddy:2-alpine
+    container_name: html-caddy-server
+    ports:
+      - "8080:80"
+      - "8443:443"
+    volumes:
+      # Mount your HTML files directory
+      - ./html:/usr/share/caddy
+      # Mount Caddy configuration
+      - ./Caddyfile:/etc/caddy/Caddyfile
+      # Mount Caddy data directory (for certificates, etc.)
+      - caddy_data:/data
+      - caddy_config:/config
+    restart: unless-stopped
+    environment:
+      - CADDY_INGRESS_NETWORKS=caddy
+
+volumes:
+  caddy_data:
+  caddy_config:
