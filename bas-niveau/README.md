@@ -9,45 +9,24 @@ Create a projects directory:
 mkdir projects
 ```
 
-Build and start the environment:
-```bash
-docker-compose up -d
-`````
-
 # Usage Options
 
-## Option 1: Interactive Shell
+Build and start the environment:
 ```bash
-# Enter the container for interactive development
-docker exec -it c-development bash
+# For Linux/MacOS
+docker run -it -v $(pwd):/workspace <image>
 
-# Now you're inside the container and can:
-gcc hello.c -o hello
-./hello
-```
+#For Windows
+docker run -it -v ${pwd}:/workspace <image>
+`````
 
-## Option 2: One-off Commands
-```bash
-# Compile a program directly from host
-docker exec c-development gcc /workspace/hello.c -o /workspace/hello
+Then use it inside your shared volume :
 
-# Run the compiled program
-docker exec c-development /workspace/hello
-
-# Or combine both:
-docker exec c-development sh -c "gcc /workspace/hello.c -o /workspace/hello && /workspace/hello"
-```
-
-## Option 3: Create Helper Scripts
-
-Create a script on your host (e.g., c-compile.sh):
 ```bash 
-#!/bin/bash
-docker exec c-development gcc /workspace/"$1" -o /workspace/"${1%.*}"
-docker exec c-development /workspace/"${1%.*}"
+#Inside your container
+gcc hello.c -o hello
 ```
 
-Then use: `./c-compile.sh hello.c`
 
 # What's Included
 The environment includes:
@@ -61,7 +40,7 @@ The environment includes:
 
 # File Structure
 ```
-c-env/
+bas-niveau/
 ├── Dockerfile
 └── projects/           # Your C source files go here
 ├── hello.c
